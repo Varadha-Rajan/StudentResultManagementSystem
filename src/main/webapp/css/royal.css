@@ -1,0 +1,91 @@
+/* royal.css - classy royal theme */
+body.royal-body {
+  font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  background: linear-gradient(135deg, #0f172a 0%, #0b1220 100%);
+  color: #e9eef8;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.royal-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.06);
+  box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+  padding: 36px;
+  width: 360px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.royal-title {
+  margin: 0 0 16px 0;
+  font-size: 20px;
+  letter-spacing: 0.6px;
+  color: #f8fafc;
+}
+
+.royal-form label {
+  display: block;
+  text-align: left;
+  margin-top: 10px;
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.royal-form input[type="text"],
+.royal-form input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.06);
+  background: rgba(255,255,255,0.02);
+  color: #f8fafc;
+  outline: none;
+}
+
+.royal-btn {
+  margin-top: 18px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  background: linear-gradient(90deg, #7c3aed, #4f46e5);
+  color: white;
+  box-shadow: 0 8px 20px rgba(79,70,229,0.18);
+}
+
+.royal-error {
+  margin-top: 12px;
+  color: #ffd6d6;
+  background: rgba(255, 13, 13, 0.06);
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+/* header for home pages */
+.royal-header {
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(90deg,#0b1220, #0f172a);
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+  color: #e6eefc;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.royal-logout {
+  color: #e6eefc;
+  text-decoration: none;
+  background: rgba(255,255,255,0.03);
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.04);
+}
