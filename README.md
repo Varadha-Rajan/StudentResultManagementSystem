@@ -50,12 +50,7 @@ This system helps educational institutions manage student records, marks, and re
 
 ---
 
-## 🗄 Database Setup
 
-Create a database in MySQL:
-
-```sql
-CREATE DATABASE student_result_db;
 
 👨‍💻 Author
 
